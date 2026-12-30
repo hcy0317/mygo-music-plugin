@@ -1,0 +1,10 @@
+node_modules/
+dist/
+artifacts/
+*.zip
+*.log
+.env
+.env.*
+*.local.json
+.DS_Store
+/.doc-gov/

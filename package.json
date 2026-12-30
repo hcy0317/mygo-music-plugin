@@ -1,0 +1,17 @@
+{
+  "name": "mygo-music-netease-enhanced",
+  "version": "0.5.4",
+  "private": true,
+  "type": "module",
+  "description": "MyGo Music 网易云增强插件：心动模式、一起听与高音质",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check index.js",
+    "pack": "node scripts/pack.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

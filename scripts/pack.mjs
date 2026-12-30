@@ -1,0 +1,16 @@
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { spawnSync } from 'node:child_process';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+await import('./build.mjs');
+const { version } = JSON.parse(await readFile(resolve(root, 'plugin.json'), 'utf8'));
+await mkdir(resolve(root, 'dist'), { recursive: true });
+const name = 'mygo-netease-enhanced-' + version + '.zip';
+const result = spawnSync('tar', ['-a', '-cf', resolve(root, 'dist', name), '-C', root, 'index.js', 'plugin.json', 'README.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md'], { stdio: 'inherit' });
+if (result.error) throw result.error;
+if (result.status !== 0) throw new Error('tar packaging failed with status ' + result.status);
+const hash = createHash('sha256').update(await readFile(resolve(root, 'dist', name))).digest('hex');
+await writeFile(resolve(root, 'dist', 'SHA256SUMS'), hash + '  ' + name + '\n');
+console.log(resolve(root, 'dist', name));

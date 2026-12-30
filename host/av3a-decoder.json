@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "id": "ffmpeg-av3a",
+  "version": "v1.0",
+  "platform": "windows-amd64",
+  "source": "https://github.com/raddyfiy/av3a_ffmpeg_decoder/releases/tag/v1.0",
+  "url": "https://github.com/raddyfiy/av3a_ffmpeg_decoder/releases/download/v1.0/av3a_ffmpeg_win.zip",
+  "archive": "av3a_ffmpeg_win-v1.0.zip",
+  "archiveBytes": 21866583,
+  "archiveSha256": "55b77de82ed8220945a331d325ab8394048c37a23189bd440bf5ca0af2833a0c",
+  "decoder": "libarcdav3a",
+  "ffmpegLicense": "GPL-2.0-or-later",
+  "files": [
+    {
+      "name": "avcodec-60.dll",
+      "bytes": 14329856,
+      "sha256": "5a912d64f869775238cf188ae36642d92e4d064b1d1ee77739190391adcf7afa"
+    },
+    {
+      "name": "avdevice-60.dll",
+      "bytes": 157184,
+      "sha256": "91811da01a163dfefe9131bada10b187879f9369274b866d39cc5e21b7c467a4"
+    },
+    {
+      "name": "avfilter-9.dll",
+      "bytes": 4436480,
+      "sha256": "9b51c53ec6b8041ac1acf0bf5a9912a5f3fd62b776fed2106f3c1db0884d5dad"
+    },
+    {
+      "name": "avformat-60.dll",
+      "bytes": 2480640,
+      "sha256": "5d620a97cb58ed62600b202788bd634cfd4a4f71098e9970e4daba89d8415d83"
+    },
+    {
+      "name": "avutil-58.dll",
+      "bytes": 1000448,
+      "sha256": "ae3f310e24c1d9142fd94134b67b2d9b3d8b4ef649db14c2f82fe4803b177d5d"
+    },
+    {
+      "name": "ffmpeg.exe",
+      "bytes": 379392,
+      "sha256": "9341d3bec9355775ea966f485f24ab593c01553a469efbd1bde25bde9f164045"
+    },
+    {
+      "name": "ffprobe.exe",
+      "bytes": 199680,
+      "sha256": "797cb908a3e5d073b3c7df57ab65d5abb5fb6e1221212390a1901aefe526d355"
+    },
+    {
+      "name": "libav3a_binaural_render.dll",
+      "bytes": 753152,
+      "sha256": "342aeba255008c70b6f3ded818e387325fc85aeb2f8fb817d70e4a8a2e19e977"
+    },
+    {
+      "name": "libAVS3AudioDec.so",
+      "bytes": 468540,
+      "sha256": "3f941246e52da6630de07faa7378c4afe636403e1618c5f3817c06fa442925d2"
+    },
+    {
+      "name": "libbz2-1.dll",
+      "bytes": 100964,
+      "sha256": "b79cd3a7102e359ef6324e98966a67939e58ec2b651ae2847cae84a4dfa453f7"
+    },
+    {
+      "name": "libdhfilter.dll",
+      "bytes": 480806,
+      "sha256": "8640a2e688a469c60e689c2b8867ed0c23ad22f992782d758f0a3d9ddb0b4a29"
+    },
+    {
+      "name": "libiconv-2.dll",
+      "bytes": 1693434,
+      "sha256": "03bf59808d117e28290e9ba11e4148f00375a94822cd64048746e88237b451cf"
+    },
+    {
+      "name": "liblzma-5.dll",
+      "bytes": 157928,
+      "sha256": "8d30b0c1c2032e3ca1f5fda6ff5d51ac41d14f672ca2028ab2c73ac178a63df2"
+    },
+    {
+      "name": "libwinpthread-1.dll",
+      "bytes": 90600,
+      "sha256": "209584d5064017920a9a5616638a173813432d1258f77575a35922c8c20e15eb"
+    },
+    {
+      "name": "postproc-57.dll",
+      "bytes": 83968,
+      "sha256": "298ea58beadc5f3f0a2c823e00e5d6bc579a6ae043765728e27c04327bf68473"
+    },
+    {
+      "name": "SDL2.dll",
+      "bytes": 8334010,
+      "sha256": "b05733370cd9fc056c6435d37b34cdf8867bf1f64de89d190911a14facff08b0"
+    },
+    {
+      "name": "swresample-4.dll",
+      "bytes": 126464,
+      "sha256": "6844aa21e00fe508977b7132d4101073407c653cbb7700bb15461c787cb110bf"
+    },
+    {
+      "name": "swscale-7.dll",
+      "bytes": 619008,
+      "sha256": "84839940d52920882fc00f3eac547a98aae2b33b49453300375fc787648ad3b0"
+    },
+    {
+      "name": "zlib1.dll",
+      "bytes": 145934,
+      "sha256": "0620022c6744f9691287be18327e2b8a1c2800a9fd5b64d16af4f9a8aa7c76dc"
+    }
+  ]
+}

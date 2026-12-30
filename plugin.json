@@ -1,0 +1,126 @@
+{
+  "id": "netease",
+  "name": "网易云音乐 · Spectre",
+  "version": "0.5.4",
+  "minAppVersion": "0.1.22",
+  "main": "index.js",
+  "playback": "stream",
+  "permissions": {
+    "network": [
+      "music.163.com",
+      "interfacepc.music.163.com",
+      "interface3.music.163.com",
+      "163cn.tv",
+      "st.music.163.com"
+    ],
+    "playbackControl": true
+  },
+  "settings": [
+    {
+      "key": "qualityLevel",
+      "label": "播放音质",
+      "help": "网易云实际返回的音质受会员权益与曲目资源限制；这里只改请求档位。",
+      "default": "native",
+      "legacyStorage": "quality.level",
+      "options": [
+        {
+          "value": "native",
+          "label": "跟随播放器"
+        },
+        {
+          "value": "standard",
+          "label": "标准"
+        },
+        {
+          "value": "higher",
+          "label": "较高"
+        },
+        {
+          "value": "exhigh",
+          "label": "极高"
+        },
+        {
+          "value": "lossless",
+          "label": "无损"
+        },
+        {
+          "value": "hires",
+          "label": "Hi-Res"
+        },
+        {
+          "value": "jyeffect",
+          "label": "高清臻音"
+        },
+        {
+          "value": "dolby",
+          "label": "杜比音效"
+        },
+        {
+          "value": "vivid",
+          "label": "臻音全景声"
+        },
+        {
+          "value": "jymaster",
+          "label": "超清母带"
+        },
+        {
+          "value": "sky",
+          "label": "沉浸环绕（立体声）"
+        }
+      ]
+    },
+    {
+      "key": "qualityFallback",
+      "label": "降级策略",
+      "help": "智能顺延会接受可播放的低档音源，缺少可用流时最多再尝试两档。任何策略均拒绝试听。",
+      "default": "cascade",
+      "options": [
+        {
+          "value": "cascade",
+          "label": "智能顺延回退"
+        },
+        {
+          "value": "confirm",
+          "label": "降级前询问确认"
+        },
+        {
+          "value": "allow",
+          "label": "允许降级"
+        },
+        {
+          "value": "reject",
+          "label": "不允许降级（严格）"
+        }
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "title": "发现音乐",
+      "builtin": "home"
+    },
+    {
+      "title": "私人漫游",
+      "builtin": "stations"
+    },
+    {
+      "title": "一起听",
+      "page": "together",
+      "icon": "together",
+      "place": "player"
+    },
+    {
+      "title": "排行榜",
+      "page": "charts",
+      "icon": "chart"
+    },
+    {
+      "title": "我喜欢的音乐",
+      "builtin": "liked"
+    },
+    {
+      "title": "我的播客",
+      "builtin": "shows"
+    }
+  ]
+}
